@@ -1,0 +1,1 @@
+COMPRENSIÓN DEL DESARROLLO DE SOFTWARE DIRIGIDO POR PRUEBAS. https://mastersoftwaretesting.com/testing-fundamentals/testing-techniques/black-box-testing
